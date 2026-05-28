@@ -14,11 +14,11 @@
 		"@repo/logs": "workspace:*",
 		"@repo/ui": "workspace:*",
 		"next-intl": "catalog:",
-		"nodemailer": "^8.0.7",
+		"nodemailer": "^8.0.9",
 		"react": "catalog:",
 		"react-dom": "catalog:",
-		"react-email": "^6.1.4",
-		"resend": "^6.12.3",
+		"react-email": "^6.5.0",
+		"resend": "^6.12.4",
 		"use-intl": "catalog:"
 	},
 	"devDependencies": {
